@@ -1,6 +1,7 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Lora, Geist_Mono } from "next/font/google"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 import "./globals.css"
 
 const lora = Lora({ subsets: ["latin"], weight: ["400", "500", "600", "700"] })
@@ -86,6 +87,7 @@ export default function RootLayout({
       </head>
       <body className={`${lora.className} antialiased bg-cafe-amber`}>
         {children}
+        <SpeedInsights />
       </body>
     </html>
   )
